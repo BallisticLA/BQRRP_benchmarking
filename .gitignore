@@ -1,0 +1,9 @@
+# MATLAB editor autosaves
+*.asv
+
+# Windows NTFS alternate-data-stream artifacts
+*:Zone.Identifier
+
+# NOTE on data policy: this repo is a frozen paper record. results/ and figures/ are
+# deliberately TRACKED (they back the BQRRP manuscript plots). Do not add ignore rules
+# for them here. Convention: agent-workspace randnla/reference/matlab-benchmark-repo-layout.md
